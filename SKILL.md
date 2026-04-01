@@ -1,5 +1,5 @@
 ---
-name: meeting-minutes
+name: meeting-decisions
 description: >
   Extract incremental meeting minutes from transcripts or Feishu documents. Focuses ONLY on
   discussion-generated information: decisions reached through debate, unresolved disagreements,
